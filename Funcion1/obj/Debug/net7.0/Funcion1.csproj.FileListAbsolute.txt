@@ -1,0 +1,15 @@
+C:\Users\labc112\Documents\s3cs\Funcion1\bin\Debug\net7.0\Funcion1.exe
+C:\Users\labc112\Documents\s3cs\Funcion1\bin\Debug\net7.0\Funcion1.deps.json
+C:\Users\labc112\Documents\s3cs\Funcion1\bin\Debug\net7.0\Funcion1.runtimeconfig.json
+C:\Users\labc112\Documents\s3cs\Funcion1\bin\Debug\net7.0\Funcion1.dll
+C:\Users\labc112\Documents\s3cs\Funcion1\bin\Debug\net7.0\Funcion1.pdb
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.csproj.AssemblyReference.cache
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.AssemblyInfoInputs.cache
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.AssemblyInfo.cs
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.csproj.CoreCompileInputs.cache
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.dll
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\refint\Funcion1.dll
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.pdb
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\Funcion1.genruntimeconfig.cache
+C:\Users\labc112\Documents\s3cs\Funcion1\obj\Debug\net7.0\ref\Funcion1.dll
